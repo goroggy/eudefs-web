@@ -62,11 +62,14 @@ The tree page counts name-level links (“from the name”, 3,504) and meaning-l
 figure is higher than the name-level count above. A link such as <code>tree.html?fogalom=motor vehicle&amp;jelentes=…</code> selects one meaning.</li>
 <li><b>Other relations than kind-of.</b> A definition can say how a term relates to another term of the <i>same</i> act
 without saying it is a kind of it, following the three “broader” relations of thesaurus standards (ISO 25964, ISO 704):
-<i>instance</i> (“‘worst case’ means the vehicle type, among a group of vehicle types, …” — 4), <i>collection</i>
-(“‘family of vehicle types’ means those vehicle types …” — 45), <i>part</i> (“‘tread’ means that part of a pneumatic
-tyre …” — 163) and <i>classification</i> (a name “type|category|class of X” — 55). They are shown in a separate band
-on the concept tree, never in the tree itself: a vehicle type is not a vehicle. A sample of 30 read by the developer: 27 clearly right, 3
-borderline (membership read as a part; “member of” has since been excluded).</li>
+<i>instance</i> (“‘worst case’ means the vehicle type, among a group of vehicle types, …” — 2), <i>collection</i>
+(“‘family of vehicle types’ means those vehicle types …” — 25), <i>part</i> (“‘tread’ means that part of a pneumatic
+tyre …” — 155) and <i>classification</i> (a name “type|category|class of X” — 54). They are shown in a separate band
+on the concept tree, never in the tree itself: a vehicle type is not a vehicle. Checked by an independent reader on a random sample of 39 (before the last tightening): 33 right;
+part-of 15 of 15 and classification 10 of 10, while “collection” (6 of 10: a subset read as a collection) and “instance” (2 of 4: a
+derived quantity read as an instance) were weak — those two triggers were then narrowed (a collection now comes only from a name
+“family|group|set|list of X”; an instance only from a selection “the X, among …”), and relations ending in a pointer-only
+definition were dropped. The narrowed layer has not been re-read.</li>
 <li><b>Pointers.</b> A definition that only refers to another act (“as defined in point (1) of Article 4 of
 Regulation (EU) 2016/679”) is linked to that act's definition of the same name.</li>
 <li><b>Hungarian names.</b> Where the Hungarian version of the same article (from HJusDefs' EU collection) has the
