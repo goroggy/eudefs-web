@@ -20,7 +20,7 @@ authentic text.</p>
 <tr><th>Acts with separated definitions</th><td>2,448</td></tr>
 <tr><th>Further acts whose definition provision is shown as text only</th><td>207 (364 provisions: the act defines by reference to other acts, or its items could not be separated)</td></tr>
 <tr><th>Definitions that point to another act (“has the meaning given in …”, “as defined in …”)</th><td>3,420, marked “by reference”</td></tr>
-<tr><th>Built</th><td>2026-12-03T10:02</td></tr>
+<tr><th>Built</th><td>2026-12-03T10:52</td></tr>
 </table>
 <p>By type of act: Regulation 1,468, Decision 456, Directive 375, UN Regulation 230, Guideline 44, Recommendation 40, Framework decision 15, Agreement 15, Other act 6, Rules of procedure 4, Common position 1, Resolution 1.</p>
 
@@ -50,6 +50,23 @@ forms (“competent authority”, “competent authorities”) stay separate ent
 Identical texts (for instance successive versions of a UN Regulation) are shown once, with all their acts.
 An acronym in brackets after a name (“real driving emissions (RDE)”) is an alternative name of the same
 entry (794 definitions; 15 of 15 sampled splits were right). Search treats singular and plural alike.</li>
+<li><b>Stepping from concept to concept.</b> Each definition has a concept page with a small graph:
+<i>uses</i> — the names the same act defines that occur in its text (35,283 links from 19,325 definitions;
+they are links in the text itself; same act only, because there the word means what the act defines it to
+mean); <i>used by</i> — the reverse; <i>points to</i> — a definition that only refers to another act
+(“as defined in point (1) of Article 4 of Regulation (EU) 2016/679”) is linked to that act's definition of
+the same name (1,717 of the 3,420 pointer definitions resolved; the rest cite an act outside this collection,
+cite it in an unparsed form, or the cited act does not define that name); <i>pointed to by</i> — the
+reverse; <i>defined together</i> — the act's other names. An independent reader checked random samples
+before the last fixes: 36 of 40 “uses” links right (the misses: a short name matched inside a longer
+defined name, or inside an ordinary compound — the first kind was then fixed, the second can remain),
+25 of 25 resolved pointers right. These readings are not stored with the data.</li>
+<li><b>Hungarian names.</b> Where the Hungarian version of the same article (from the companion Hungarian
+collection, HJusDefs) has the same number of items, the items are paired one by one: 18,344 definitions show
+their Hungarian name (“waste holder” – “hulladékbirtokos”). Article numbers are the same in every language
+version; articles whose item counts differ are not paired. An independent reader found 40 of 40 sampled pairs
+aligned (none shifted by an item). The name links to HJusDefs only where HJusDefs has it as a concept
+(13,994 of the 18,344); the others are shown as text, because a search there would come back empty.</li>
 <li><b>Broader and narrower names.</b> A name that ends in another defined name is linked to it
 (“electric vehicle” → “vehicle”; 8,814 names). This is read from the names only, never for names
 with a preposition (“processing of personal data”) or a negating first word (“non-scheduled flight”);
