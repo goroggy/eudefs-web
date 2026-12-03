@@ -1,122 +1,83 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About — EU Definitions</title>
+<meta name="description" content="How EU Definitions was made: scope, extraction, the concept graph and tree, and what was measured.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="EU Definitions">
+<meta property="og:title" content="About — EU Definitions"><meta property="og:locale" content="en_GB">
+<meta property="og:description" content="Defined terms in EU legislation: how the collection was made and how well it works, measured.">
 <style>body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d2330;background:#f6f7f9}
-main{max-width:760px;margin:0 auto;padding:24px 16px 60px}h1{font-size:26px}h2{font-size:19px;margin-top:28px}a{color:#1f4e9c}
+main{max-width:780px;margin:0 auto;padding:24px 16px 60px}h1{font-size:26px}h2{font-size:19px;margin-top:28px}a{color:#1f4e9c}
 table{border-collapse:collapse;margin:8px 0}td,th{border:1px solid #dfe3ea;padding:4px 10px;text-align:left;background:#fff;vertical-align:top}
 code{background:#eef1f6;padding:1px 4px;border-radius:4px}</style></head>
 <body><main>
-<p><a href="eudefs.html">← Back to the definitions</a></p>
+<p><a href="eudefs.html">← Back to the definitions</a> · <a href="tree.html">Concept tree</a></p>
 <h1>About EU Definitions</h1>
 <p>EU Definitions collects the terms that EU acts define for themselves — the “For the purposes of this
-Regulation, the following definitions apply” provisions — and shows every definition of a name side by
-side, each linked to its act on EUR-Lex. It is not an official publication; the act on EUR-Lex is the
-authentic text.</p>
+Regulation, the following definitions apply” provisions — and shows every definition of a name side by side,
+with the concepts it uses and is used by, its broader and narrower names, and the act on EUR-Lex. It is the
+English sibling of the Hungarian <a href="https://goroggy.github.io/hjusdefs-web/hjusdefs.html">HJusDefs</a> and
+uses the same viewer. It is not an official publication: the act on EUR-Lex is the authentic text.</p>
 
 <h2>What is in it</h2>
 <table>
-<tr><th>Definitions</th><td>34,710</td></tr>
-<tr><th>Different names</th><td>17,647 (a name counts once whatever its case, quote marks, hyphen or a leading “the”)</td></tr>
-<tr><th>Acts with separated definitions</th><td>2,448</td></tr>
-<tr><th>Further acts whose definition provision is shown as text only</th><td>207 (364 provisions: the act defines by reference to other acts, or its items could not be separated)</td></tr>
-<tr><th>Definitions that point to another act (“has the meaning given in …”, “as defined in …”)</th><td>3,420, marked “by reference”</td></tr>
-<tr><th>Built</th><td>2026-12-03T10:52</td></tr>
+<tr><th>Definitions</th><td>34,710 from 2,448 acts in force (plus 207 acts whose definition provision could not be split into items)</td></tr>
+<tr><th>Different terms</th><td>17,799 term names as spelled (17,647 when hyphen, leading article and acronym variants are merged)</td></tr>
+<tr><th>“Uses” links between terms</th><td>26,104 — a definition uses, in its text, a term the same act defines</td></tr>
+<tr><th>Terms defined together in one act</th><td>2,379 acts with 2–193 terms each (the “co-defined” option and the ⁂ act map)</td></tr>
+<tr><th>Broader / narrower links (the tree)</th><td>5,318 — headok 2,506, genus 1,814, genus+head 833, head 165</td></tr>
+<tr><th>Statements true in one act only</th><td>8,343 (shown in the hierarchy band with the act's name, not in the tree)</td></tr>
+<tr><th>Definitions pointing to another act's definition</th><td>1,717 resolved (of 3,420 pointer definitions)</td></tr>
+<tr><th>Hungarian names</th><td>18,344 items paired with the Hungarian version of the same article; 13,994 of them link to HJusDefs</td></tr>
 </table>
-<p>By type of act: Regulation 1,468, Decision 456, Directive 375, UN Regulation 230, Guideline 44, Recommendation 40, Framework decision 15, Agreement 15, Other act 6, Rules of procedure 4, Common position 1, Resolution 1.</p>
 
 <h2>How it was made</h2>
 <ol>
-<li><b>Scope.</b> An expert search on the EUR-Lex web service, run on 2 December 2026, for documents of
-the <i>legislation</i> sub-domain marked <i>in force</i> whose English text contains “definition” or
-“definitions”: 10,144 documents. Merger-control decisions (2,401) are left out: in a sample of 22,
-none defined a term. Of the remaining 7,743, 7,741 have an English text, and 2,655 of them have a
-definition provision found here. The others mention the word without defining anything (“within the
-definition of”), or define in a shape this extraction does not read, such as definitions inside annexes.</li>
-<li><b>Text.</b> The English text of each act from the Publications Office (CELLAR): the structured
-XHTML where it exists, otherwise the older HTML, and for 15 acts only a PDF.</li>
-<li><b>Definition provisions.</b> An article (or, in UN Regulations and recommendations, a numbered
-section) counts if its title says “Definition(s)”, or if it contains definition-shaped items
-(<code>‘term’ means …</code>, <code>‘term’: …</code>, <code>‘term’ has the meaning …</code>).
-Articles that amend another act are excluded: the definitions they quote belong to that other act.
-Definitions in annexes are not included, except where an agreement or protocol annexed to an act has
-its own definition article (133 definitions in 15 acts, labelled “in an annexed text”).
-Documents that the search returned but that are not legislation — Court of Auditors special reports,
-Ombudsman reports, Commission notices and communications, an ECB opinion, declarations, a budget
-adoption: 10 acts — are left out. A few acts of the institutions that are not legislative in the
-strict sense remain (rules of procedure, interinstitutional agreements, a code of conduct).</li>
-<li><b>Grouping.</b> Definitions are grouped by <i>name</i>, never by meaning: the same name often means
-different things in different acts, and that is what the side-by-side view is for. Singular and plural
-forms (“competent authority”, “competent authorities”) stay separate entries, linked to each other.
-Identical texts (for instance successive versions of a UN Regulation) are shown once, with all their acts.
-An acronym in brackets after a name (“real driving emissions (RDE)”) is an alternative name of the same
-entry (794 definitions; 15 of 15 sampled splits were right). Search treats singular and plural alike.</li>
-<li><b>Stepping from concept to concept.</b> Each definition has a concept page with a small graph:
-<i>uses</i> — the names the same act defines that occur in its text (35,283 links from 19,325 definitions;
-they are links in the text itself; same act only, because there the word means what the act defines it to
-mean); <i>used by</i> — the reverse; <i>points to</i> — a definition that only refers to another act
-(“as defined in point (1) of Article 4 of Regulation (EU) 2016/679”) is linked to that act's definition of
-the same name (1,717 of the 3,420 pointer definitions resolved; the rest cite an act outside this collection,
-cite it in an unparsed form, or the cited act does not define that name); <i>pointed to by</i> — the
-reverse; <i>defined together</i> — the act's other names. An independent reader checked random samples
-before the last fixes: 36 of 40 “uses” links right (the misses: a short name matched inside a longer
-defined name, or inside an ordinary compound — the first kind was then fixed, the second can remain),
-25 of 25 resolved pointers right. These readings are not stored with the data.</li>
-<li><b>Hungarian names.</b> Where the Hungarian version of the same article (from the companion Hungarian
-collection, HJusDefs) has the same number of items, the items are paired one by one: 18,344 definitions show
-their Hungarian name (“waste holder” – “hulladékbirtokos”). Article numbers are the same in every language
-version; articles whose item counts differ are not paired. An independent reader found 40 of 40 sampled pairs
-aligned (none shifted by an item). The name links to HJusDefs only where HJusDefs has it as a concept
-(13,994 of the 18,344); the others are shown as text, because a search there would come back empty.</li>
-<li><b>Broader and narrower names.</b> A name that ends in another defined name is linked to it
-(“electric vehicle” → “vehicle”; 8,814 names). This is read from the names only, never for names
-with a preposition (“processing of personal data”) or a negating first word (“non-scheduled flight”);
-in a sample of 40 links read by hand, 38 were right and the 2 wrong ones were of the negating kind now
-excluded.</li>
-<li><b>Do the definitions nest? A language-model check per link.</b> For 8,687 of the 8,814 links one
-definition of each name was shown to a language model (Claude Sonnet, in batches of 300; where one act
-defines both names, the two definitions from that act), with the question whether everything the
-narrower definition covers is a kind of what the broader one covers. The other 127 links are marked
-“not checked”: their broader name is only an alternative name (such as an acronym) with no definition of
-its own. Result: “nests” 3,348, “not under it” 5,183, “unclear” 156. Across acts the broader word often
-has an act-specific meaning (“function” = a seafarer's tasks under the STCW Code), so “not under it” often
-means only that the one broader definition shown is narrow; where one act defines both names (1,646
-links, marked “same act”) 1,441 of 1,646 nest. How far to trust it: two hand readings of random verdicts
-(40 and 50 links; the readings themselves are not stored) agreed with the model in 35 of 40 and 47 of 50,
-and nearly all differences were a too lenient “nests”. Asked again on the 130 pilot links judged on the
-same two definitions, the model gave the same verdict in 110. No gold sample labelled by a person
-exists yet. The verdicts are published as <a href="relations_verdicts.jsonl">relations_verdicts.jsonl</a>
-and are not recomputed: a model's answers are not exactly reproducible.</li>
+<li><b>Scope.</b> An expert search on the EUR-Lex web service (2 December 2026) for documents of the
+<i>legislation</i> sub-domain marked <i>in force</i> whose English text contains “definition(s)”: 10,144
+documents; merger decisions (2,401) left out. Reports, notices, opinions, declarations and a budget act
+(10 acts) are left out as not legislation.</li>
+<li><b>Text.</b> The English text of each act from the Publications Office (CELLAR) — XHTML, older HTML, or PDF.
+Each text is the act <i>as adopted</i>, not a consolidated version; a link to the consolidated text is offered where EUR-Lex has one.</li>
+<li><b>Definition provisions</b> are the articles (or numbered sections of UN Regulations and recommendations)
+titled “Definitions”, or holding definition-shaped items (<code>‘term’ means …</code>). Articles that amend another
+act are excluded; definitions inside annexes are not covered.</li>
+<li><b>Uses.</b> A term the same act defines, found in a definition's text after the defined name itself; the longer
+name wins (“ISOFIX child restraint system” over “restraint”). Same act only: there the word means what the act defines it to mean.</li>
+<li><b>The tree</b> follows the strict rule of HJusDefs. <i>genus</i>: the definition says what kind of thing the
+term is (“‘piglet’ means a pig from birth to weaning”); it enters the tree if one act defines both terms, or if at
+least two acts with two different wordings say so — otherwise it stays a local statement. <i>headok</i>: the name ends
+in another defined name (“electric vehicle” → “vehicle”) and a language-model check of the two definitions found that
+they nest; <i>head</i>: the same, not confirmed by the check (shown as a candidate). <i>genus+head</i>: both. A link the check found
+not to nest is not in the tree. The tree has no cycles: where two links contradict each other, the name-carried one stays
+and the other becomes a local statement.</li>
+<li><b>Pointers.</b> A definition that only refers to another act (“as defined in point (1) of Article 4 of
+Regulation (EU) 2016/679”) is linked to that act's definition of the same name.</li>
+<li><b>Hungarian names.</b> Where the Hungarian version of the same article (from HJusDefs' EU collection) has the
+same number of items, the items are paired one by one. Article numbers are the same in every language version.</li>
 </ol>
 
 <h2>How well it works (measured)</h2>
 <ul>
-<li>The same EU acts were also processed in Hungarian by an independent pipeline. On the 1,883 acts
-present in both, the Hungarian side has 2,071 definition articles; the English extraction finds 1,975.
-Of the 96 it does not find, 52 are articles that amend another act (correctly left out
-here), 15 are in acts where the English text yielded no definition article, and 29
-are other cases. On the 1,975 articles found by both, the number of items is equal or off by one in
-1,717; English has more items in 226, fewer in 32; 81 articles differ by five items
-or more. During development 8 of the “more in English” articles were read by hand and the English
-reading was right in all 8 (the Hungarian cutter misses synonym chains such as ‘X’ or ‘Y’); that reading
-is not stored with the data, and the “fewer” cases have not all been read.</li>
-<li><b>Random sample, read by an independent reviewer</b> (120 definitions, seed 20261202,
-stored as <code>review_sample.json</code>): 118 of 120 had the right name, exactly one definition
-as text, and the right “by reference” mark. Two earlier readings (before the last fixes) found the defect
-types that were then fixed; their records are not stored with the data. The sample was read before the
-final small fixes (formula symbols, footnote marks, the pointer mark), which were checked by count.</li>
-<li><b>Known limits, counted:</b> 287 definitions (0.8%) do not end like a sentence; 172 of
-them are in UN Regulations (items carrying a table or formula); the rest include old texts whose list
-dashes were kept and items that were cut (their share is not measured). 86 end with a colon; in a sample of 8 of these, 5 were followed
-by sub-points that are themselves defined names with their own entries. Definitions written inside running text without quotation marks are not
-separated into items (their provision is shown as text); definitions in annexes are not covered.
-Whether the search found every act with a definition provision has not been measured: it only finds acts
-whose English text contains the word “definition(s)”, and merger decisions were left out on a sample of 22.</li>
-<li>Search finds names by exact words and word beginnings; close spellings are offered separately, only
-when nothing matches.</li>
+<li><b>Items:</b> an independent reviewer read a random sample of 120 definitions (seed 20261202,
+<a href="review_sample.json">review_sample.json</a>): 118 were right (name, exactly one definition, pointer
+mark). The sample was read before the final small fixes, which were checked by count.</li>
+<li><b>Against the Hungarian extraction</b> of the same acts: on 1,883 acts present in both, the Hungarian side has
+2,071 definition articles and the English extraction finds 1,975; of the rest, 52 are amending articles
+correctly left out here. On 1,975 articles found by both, the item count is equal or off by one in 1,717.</li>
+<li><b>Links</b> (independent readings of random samples, not stored): uses 36 of 40 right before the longer-name fix;
+pointers 25 of 25; Hungarian pairs 40 of 40, none shifted. Genus tree links: an independent reader found 23 of 30 right before the last fixes (genus taken from a complement instead of the head, quantity words such as “set of”, a minority act deciding a name); after those fixes a fresh sample of 30 read by the developer:
+26 right, before the final quantity-word fix (the remaining kind of miss: a head that is not a kind, such as “threat of serious injury” under “serious injury”).</li>
+<li><b>Language-model check of head-word links:</b> 8,687 links checked (<a href="relations_verdicts.jsonl">relations_verdicts.jsonl</a>):
+nest 3,348, do not nest 5,183, unclear 156. Read by hand, the model agreed in 35 of 40 and 47 of 50
+verdicts, its errors mostly a too lenient “nests”. No gold sample labelled by a person exists yet.</li>
+<li><b>Known limits:</b> definitions written in running text without quotation marks are not split into items;
+definitions in annexes are not covered; terms are grouped by name, never by meaning (the same name often means
+different things in different acts — that is what the side-by-side view is for); 287 definitions (0.8%) do
+not end like a sentence (mostly UN Regulation items carrying a table or formula).</li>
 </ul>
 
 <h2>Sources and licence</h2>
-<p>Texts, titles and dates: © European Union, <a href="https://eur-lex.europa.eu/">EUR-Lex</a> and the
-Publications Office (CELLAR); reuse is authorised under the Commission's reuse policy. Search:
-MiniSearch (MIT licence).</p>
+<p>Texts, titles and dates: © European Union, <a href="https://eur-lex.europa.eu/">EUR-Lex</a> and the Publications
+Office (CELLAR); reuse is authorised under the Commission's reuse policy. Viewer: HJusDefs. Search: MiniSearch (MIT).
+Graph layout: elkjs (EPL-2.0), shipped unchanged as a separate file.</p>
 </main></body></html>
