@@ -1,0 +1,25 @@
+{
+ "common_acts": 1883,
+ "hu_articles": 2071,
+ "hu_found": 1975,
+ "both": 1975,
+ "within_one": 1717,
+ "item_counts": {
+  "equal": 1408,
+  "en_higher": 226,
+  "off_by_one": 309,
+  "en_lower": 32
+ },
+ "missed_reason": {
+  "amending_article": 52,
+  "other": 29,
+  "act_without_en_unit": 15
+ },
+ "gap_5_or_more": 81,
+ "cross_cutter": {
+  "legacy_lower": 63,
+  "equal": 1990,
+  "off_by_one": 228,
+  "legacy_higher": 58
+ }
+}

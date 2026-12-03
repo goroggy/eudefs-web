@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — EU Definitions</title>
+<style>body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d2330;background:#f6f7f9}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}h1{font-size:26px}h2{font-size:19px;margin-top:28px}a{color:#1f4e9c}
+table{border-collapse:collapse;margin:8px 0}td,th{border:1px solid #dfe3ea;padding:4px 10px;text-align:left;background:#fff;vertical-align:top}
+code{background:#eef1f6;padding:1px 4px;border-radius:4px}</style></head>
+<body><main>
+<p><a href="eudefs.html">← Back to the definitions</a></p>
+<h1>About EU Definitions</h1>
+<p>EU Definitions collects the terms that EU acts define for themselves — the “For the purposes of this
+Regulation, the following definitions apply” provisions — and shows every definition of a name side by
+side, each linked to its act on EUR-Lex. It is not an official publication; the act on EUR-Lex is the
+authentic text.</p>
+
+<h2>What is in it</h2>
+<table>
+<tr><th>Definitions</th><td>34,710</td></tr>
+<tr><th>Different names</th><td>17,647 (a name counts once whatever its case, quote marks, hyphen or a leading “the”)</td></tr>
+<tr><th>Acts with separated definitions</th><td>2,448</td></tr>
+<tr><th>Further acts whose definition provision is shown as text only</th><td>207 (364 provisions: the act defines by reference to other acts, or its items could not be separated)</td></tr>
+<tr><th>Definitions that point to another act (“has the meaning given in …”, “as defined in …”)</th><td>3,420, marked “by reference”</td></tr>
+<tr><th>Built</th><td>2026-12-03T10:02</td></tr>
+</table>
+<p>By type of act: Regulation 1,468, Decision 456, Directive 375, UN Regulation 230, Guideline 44, Recommendation 40, Framework decision 15, Agreement 15, Other act 6, Rules of procedure 4, Common position 1, Resolution 1.</p>
+
+<h2>How it was made</h2>
+<ol>
+<li><b>Scope.</b> An expert search on the EUR-Lex web service, run on 2 December 2026, for documents of
+the <i>legislation</i> sub-domain marked <i>in force</i> whose English text contains “definition” or
+“definitions”: 10,144 documents. Merger-control decisions (2,401) are left out: in a sample of 22,
+none defined a term. Of the remaining 7,743, 7,741 have an English text, and 2,655 of them have a
+definition provision found here. The others mention the word without defining anything (“within the
+definition of”), or define in a shape this extraction does not read, such as definitions inside annexes.</li>
+<li><b>Text.</b> The English text of each act from the Publications Office (CELLAR): the structured
+XHTML where it exists, otherwise the older HTML, and for 15 acts only a PDF.</li>
+<li><b>Definition provisions.</b> An article (or, in UN Regulations and recommendations, a numbered
+section) counts if its title says “Definition(s)”, or if it contains definition-shaped items
+(<code>‘term’ means …</code>, <code>‘term’: …</code>, <code>‘term’ has the meaning …</code>).
+Articles that amend another act are excluded: the definitions they quote belong to that other act.
+Definitions in annexes are not included, except where an agreement or protocol annexed to an act has
+its own definition article (133 definitions in 15 acts, labelled “in an annexed text”).
+Documents that the search returned but that are not legislation — Court of Auditors special reports,
+Ombudsman reports, Commission notices and communications, an ECB opinion, declarations, a budget
+adoption: 10 acts — are left out. A few acts of the institutions that are not legislative in the
+strict sense remain (rules of procedure, interinstitutional agreements, a code of conduct).</li>
+<li><b>Grouping.</b> Definitions are grouped by <i>name</i>, never by meaning: the same name often means
+different things in different acts, and that is what the side-by-side view is for. Singular and plural
+forms (“competent authority”, “competent authorities”) stay separate entries, linked to each other.
+Identical texts (for instance successive versions of a UN Regulation) are shown once, with all their acts.
+An acronym in brackets after a name (“real driving emissions (RDE)”) is an alternative name of the same
+entry (794 definitions; 15 of 15 sampled splits were right). Search treats singular and plural alike.</li>
+<li><b>Broader and narrower names.</b> A name that ends in another defined name is linked to it
+(“electric vehicle” → “vehicle”; 8,814 names). This is read from the names only, never for names
+with a preposition (“processing of personal data”) or a negating first word (“non-scheduled flight”);
+in a sample of 40 links read by hand, 38 were right and the 2 wrong ones were of the negating kind now
+excluded.</li>
+<li><b>Do the definitions nest? A language-model check per link.</b> For 8,687 of the 8,814 links one
+definition of each name was shown to a language model (Claude Sonnet, in batches of 300; where one act
+defines both names, the two definitions from that act), with the question whether everything the
+narrower definition covers is a kind of what the broader one covers. The other 127 links are marked
+“not checked”: their broader name is only an alternative name (such as an acronym) with no definition of
+its own. Result: “nests” 3,348, “not under it” 5,183, “unclear” 156. Across acts the broader word often
+has an act-specific meaning (“function” = a seafarer's tasks under the STCW Code), so “not under it” often
+means only that the one broader definition shown is narrow; where one act defines both names (1,646
+links, marked “same act”) 1,441 of 1,646 nest. How far to trust it: two hand readings of random verdicts
+(40 and 50 links; the readings themselves are not stored) agreed with the model in 35 of 40 and 47 of 50,
+and nearly all differences were a too lenient “nests”. Asked again on the 130 pilot links judged on the
+same two definitions, the model gave the same verdict in 110. No gold sample labelled by a person
+exists yet. The verdicts are published as <a href="relations_verdicts.jsonl">relations_verdicts.jsonl</a>
+and are not recomputed: a model's answers are not exactly reproducible.</li>
+</ol>
+
+<h2>How well it works (measured)</h2>
+<ul>
+<li>The same EU acts were also processed in Hungarian by an independent pipeline. On the 1,883 acts
+present in both, the Hungarian side has 2,071 definition articles; the English extraction finds 1,975.
+Of the 96 it does not find, 52 are articles that amend another act (correctly left out
+here), 15 are in acts where the English text yielded no definition article, and 29
+are other cases. On the 1,975 articles found by both, the number of items is equal or off by one in
+1,717; English has more items in 226, fewer in 32; 81 articles differ by five items
+or more. During development 8 of the “more in English” articles were read by hand and the English
+reading was right in all 8 (the Hungarian cutter misses synonym chains such as ‘X’ or ‘Y’); that reading
+is not stored with the data, and the “fewer” cases have not all been read.</li>
+<li><b>Random sample, read by an independent reviewer</b> (120 definitions, seed 20261202,
+stored as <code>review_sample.json</code>): 118 of 120 had the right name, exactly one definition
+as text, and the right “by reference” mark. Two earlier readings (before the last fixes) found the defect
+types that were then fixed; their records are not stored with the data. The sample was read before the
+final small fixes (formula symbols, footnote marks, the pointer mark), which were checked by count.</li>
+<li><b>Known limits, counted:</b> 287 definitions (0.8%) do not end like a sentence; 172 of
+them are in UN Regulations (items carrying a table or formula); the rest include old texts whose list
+dashes were kept and items that were cut (their share is not measured). 86 end with a colon; in a sample of 8 of these, 5 were followed
+by sub-points that are themselves defined names with their own entries. Definitions written inside running text without quotation marks are not
+separated into items (their provision is shown as text); definitions in annexes are not covered.
+Whether the search found every act with a definition provision has not been measured: it only finds acts
+whose English text contains the word “definition(s)”, and merger decisions were left out on a sample of 22.</li>
+<li>Search finds names by exact words and word beginnings; close spellings are offered separately, only
+when nothing matches.</li>
+</ul>
+
+<h2>Sources and licence</h2>
+<p>Texts, titles and dates: © European Union, <a href="https://eur-lex.europa.eu/">EUR-Lex</a> and the
+Publications Office (CELLAR); reuse is authorised under the Commission's reuse policy. Search:
+MiniSearch (MIT licence).</p>
+</main></body></html>

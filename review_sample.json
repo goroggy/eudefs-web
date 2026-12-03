@@ -1,0 +1,968 @@
+{
+ "review": "independent output-reviewer, third reading, 2026-12-02",
+ "seed": 20261202,
+ "draw": "random.sample: 80 non-UN-Regulation definitions + 40 UN Regulation or CELEX year < 2005",
+ "judged": "right name; text exactly one definition (not cut, not run on, not prose); by_reference right",
+ "items": [
+  {
+   "celex": "32011L0016",
+   "term": "administrative enquiry",
+   "text_start": "‘administrative enquiry’ means all controls, checks and other action taken by Member States in the performance of their duties with a view to ensuring the prope",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32022L2523",
+   "term": "fiscal year",
+   "text_start": "‘fiscal year’ means the accounting period with respect to which the ultimate parent entity of an MNE group or of a large-scale domestic group prepares its conso",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014R0596",
+   "term": "commodity",
+   "text_start": "‘commodity’ means a commodity as defined in point (1) of Article 2 of Commission Regulation (EC) No 1287/2006 (19);",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "31998L0026",
+   "term": "netting",
+   "text_start": "‘netting’ shall mean the conversion into one net claim or one net obligation of claims and obligations resulting from transfer orders which a participant or par",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32024R1624",
+   "term": "crypto-asset",
+   "text_start": "‘crypto-asset’ means a crypto-asset as defined in Article 3(1), point (5), of Regulation (EU) 2023/1114 except when falling under the categories listed in Artic",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32009R0223",
+   "term": "other staff of the Commission (Eurostat)",
+   "text_start": "‘other staff of the Commission (Eurostat)’ means the servants of the Communities, within the meaning of Articles 2 to 5 of the Conditions of Employment of Other",
+   "by_reference": true,
+   "correct": false,
+   "defect": "by_reference true on a real definition"
+  },
+  {
+   "celex": "32019R0818",
+   "term": "border authority",
+   "text_start": "‘border authority’ means the border guard assigned in accordance with national law to carry out border checks;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32013R0575",
+   "term": "investment firm",
+   "text_start": "‧investment firm‧ means a person as defined in point (1) of Article 4(1) of Directive 2004/39/EC, which is subject to the requirements imposed by that Directive",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32020D0655",
+   "term": "Union institutions and bodies",
+   "text_start": "‘Union institutions and bodies’ means Union institutions and bodies as defined in point (10) of Article 3 of Regulation (EU) 2018/1725;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32013R0543",
+   "term": "redispatching",
+   "text_start": "‘redispatching’ means a measure activated by one or several system operators by altering the generation and/or load pattern in order to change physical flows in",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "31997L0009",
+   "term": "investor",
+   "text_start": "'investor` shall mean any person who has entrusted money or instruments to an investment firm in connection with investment business;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014R0208",
+   "term": "funds",
+   "text_start": "‘funds’ means financial assets and benefits of every kind, including, but not limited to: cash, cheques, claims on money, drafts, money orders and other payment",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R2067",
+   "term": "inherent risk",
+   "text_start": "‘inherent risk’ means the susceptibility of a parameter in the operator's or aircraft operator's report to misstatements that could be material, individually or",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32020R0990",
+   "term": "habitat",
+   "text_start": "‘habitat’ means aquatic areas distinguished by geographical, abiotic and biotic features whether entirely natural or semi-natural;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32003L0004",
+   "term": "Public authority",
+   "text_start": "\"Public authority\" shall mean: (a) government or other public administration, including public advisory bodies, at national, regional or local level; (b) any na",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32015D0443",
+   "term": "Staff Regulations",
+   "text_start": "‘Staff Regulations’ means the Staff Regulations of officials of the European Union, as laid down by Regulation (EEC, Euratom, ECSC) No 259/68 of the Council (5)",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R0675",
+   "term": "transhipment declaration",
+   "text_start": "‘transhipment declaration’ means the document set out in Annex IV;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32010L0040",
+   "term": "nomadic device",
+   "text_start": "‘nomadic device’ means a portable communication or information device that can be brought inside the vehicle to support the driving task and/or the transport op",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32010R0072",
+   "term": "deficiency",
+   "text_start": "‘deficiency’ means failure to comply with the requirements laid down in Regulation (EC) No 300/2008;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32006R0561",
+   "term": "motor vehicle",
+   "text_start": "‘motor vehicle’: any self-propelled vehicle travelling on the road, other than a vehicle permanently running on rails, and normally used for carrying passengers",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32020R1503",
+   "term": "project owner",
+   "text_start": "‘project owner’ means any natural or legal person who seeks funding through a crowdfunding platform;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32006L0021",
+   "term": "receiving body of water",
+   "text_start": "‘receiving body of water’ means surface waters, groundwater, transitional waters and coastal water as defined in Article 2(1), (2), (6) and (7) of Directive 200",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R2844",
+   "term": "fees",
+   "text_start": "‘fees’ means payments levied by competent authorities in the context of proceedings under the legal acts listed in Annex I;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32015D0444",
+   "term": "premises",
+   "text_start": "‘premises’ means any immovable or assimilated property and possessions of the Commission;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014R0596",
+   "term": "organised trading facility",
+   "text_start": "‘organised trading facility’ or ‘OTF’ means a system or facility in the Union as defined in point (23) of Article 4(1) of Directive 2014/65/EU;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R1470",
+   "term": "transacted dwelling",
+   "text_start": "‘transacted dwelling’ means a dwelling the legal ownership of which was transferred as a result of a sales transaction including the purchase of shares in a hou",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R1805",
+   "term": "substitute sources of energy",
+   "text_start": "‘substitute sources of energy’ means renewable energy generated on board or electricity supplied from OPS;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32016L0801",
+   "term": "family members",
+   "text_start": "‘family members’ means third-country nationals as defined in Article 4(1) of Directive 2003/86/EC.",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32019R0452",
+   "term": "undertaking of a third country",
+   "text_start": "‘undertaking of a third country’ means an undertaking constituted or otherwise organised under the laws of a third country.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32017R0625",
+   "term": "identity check",
+   "text_start": "‘identity check’ means a visual inspection to verify that the content and the labelling of a consignment, including the marks on animals, seals and means of tra",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32013L0059",
+   "term": "radiation source",
+   "text_start": "\"radiation source\" means an entity that may cause exposure, such as by emitting ionising radiation or by releasing radioactive material;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018D0170",
+   "term": "event",
+   "text_start": "‘event’ means any planned occasion organised by or with the participation of the EURES Member or Partner to provide information on intra-EU labour mobility or t",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R2117",
+   "term": "authorised users",
+   "text_start": "‘authorised users’ means the Commission, the Agency, national competent authorities and any competent authority of the Member State entrusted with the investiga",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32019R2018",
+   "term": "gross volume",
+   "text_start": "‘gross volume’ means the volume within the inside liners of the compartment without internal fittings and with door or lid closed, in cubic decimeters (dm3) or ",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014Q0714(01)",
+   "term": "Staff Regulations",
+   "text_start": "‘Staff Regulations’ means the Regulation laying down the Staff Regulations of Officials of the European Union and the Conditions of Employment of other servants",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32017R1485",
+   "term": "area control error",
+   "text_start": "‘area control error’ or ‘ACE’ means the sum of the power control error (‘ΔP’), that is the real-time difference between the measured actual real time power inte",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32008R1272",
+   "term": "mixture",
+   "text_start": "‘mixture’ means a mixture or solution composed of two or more substances;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32016R0631",
+   "term": "excitation control system",
+   "text_start": "‘excitation control system’ means a feedback control system that includes the synchronous machine and its excitation system;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32020D0637",
+   "term": "terrorist offence",
+   "text_start": "‘terrorist offence’ has the same meaning as under Article 3 of Directive (EU) 2017/541 of the European Parliament and of the Council (6);",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32023R1804",
+   "term": "passenger ship",
+   "text_start": "‘passenger ship’ means a ship which carries more than 12 passengers, including cruise ships, high-speed passenger crafts and ro-ro passenger ships;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32022R2554",
+   "term": "public authority",
+   "text_start": "‘public authority’ means any government or other public administration entity, including national central banks.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32021O0833",
+   "term": "consolidated basis",
+   "text_start": "‘consolidated basis’ means ‘consolidated basis’ as defined in Article 4(1)(48) of Regulation (EU) No 575/2013;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32009R0595",
+   "term": "tampering",
+   "text_start": "‘tampering’ means inactivation, adjustment or modification of the vehicle emissions control or propulsion system, including any software or other logical contro",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32016R0399",
+   "term": "coastal fisheries",
+   "text_start": "‘coastal fisheries’ means fishing carried out with the aid of vessels which return every day or within 36 hours to a port situated in the territory of a Member ",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R2066",
+   "term": "leakage",
+   "text_start": "‘leakage’ means leakage as defined in Article 3(5) of Directive 2009/31/EC;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32011R0181",
+   "term": "bus stop",
+   "text_start": "‘bus stop’ means any point other than a terminal where according to the specified route a regular service is scheduled to stop for passengers to board or alight",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32015R0751",
+   "term": "debit card",
+   "text_start": "‘debit card’ means a category of payment instrument that enables the payer to initiate a debit card transaction excluding those with prepaid cards;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32012R0530",
+   "term": "heavy grade oil",
+   "text_start": "‘heavy grade oil’ means: crude oils of a density at 15 °C of over 900 kg/m3 (corresponding to an API grade of less than 25,7); oils other than crude oils and of",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014L0059",
+   "term": "recipient",
+   "text_start": "‘recipient’ means the entity to which shares, other instruments of ownership, debt instruments, assets, rights or liabilities, or any combination of those items",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32025R0512",
+   "term": "trans-European system",
+   "text_start": "‘trans-European system’ means a collection of collaborating systems with responsibilities distributed across the national administrations and the Commission and",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R1999",
+   "term": "system for policies and measures and projections",
+   "text_start": "‘system for policies and measures and projections’ means a system of institutional, legal and procedural arrangements established for reporting policies and mea",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R2066",
+   "term": "preliminary emission factor",
+   "text_start": "‘preliminary emission factor’ means the assumed total emission factor of a fuel or material based on the carbon content of its biomass fraction and its fossil f",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32012R0649",
+   "term": "Party to the Convention",
+   "text_start": "‘Party to the Convention’ or ‘Party’ means a State or a regional economic integration organisation that has consented to be bound by the Convention and for whic",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32017R1485",
+   "term": "aggregated netted external schedule",
+   "text_start": "‘aggregated netted external schedule’ means a schedule representing the netted aggregation of all external TSO schedules and external commercial trade schedules",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014R1321",
+   "term": "LSA aircraft",
+   "text_start": "‘LSA aircraft’ means a light sport aeroplane which has all of the following characteristics: a Maximum Take-off Mass (MTOM) of not more than 600 kg; a maximum s",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32013L0036",
+   "term": "subsidiary",
+   "text_start": "‧subsidiary‧ means subsidiary as defined in point (16) of Article 4(1) of Regulation (EU) No 575/2013;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32006R1287",
+   "term": "securities financing transaction",
+   "text_start": "‘securities financing transaction’ means an instance of stock lending or stock borrowing or the lending or borrowing of other financial instruments, a repurchas",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32008F0909",
+   "term": "sentence",
+   "text_start": "‘sentence’ shall mean any custodial sentence or any measure involving deprivation of liberty imposed for a limited or unlimited period of time on account of a c",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32024R1103",
+   "term": "separate related control",
+   "text_start": "‘separate related control’ means a control intended to be used with local space heaters in scope of this Regulation but placed on the market separately;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014L0059",
+   "term": "financial institution",
+   "text_start": "‘financial institution’ means a financial institution as defined in point (26) of Article 4(1) of Regulation (EU) No 575/2013;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014L0031",
+   "term": "harmonised standard",
+   "text_start": "‘harmonised standard’ means harmonised standard as defined in point (c) of point 1 of Article 2 of Regulation (EU) No 1025/2012;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32017R1485",
+   "term": "time to recover frequency",
+   "text_start": "‘time to recover frequency’ means, for the synchronous areas GB and IE/NI, the maximum expected time after the occurrence of an imbalance smaller than or equal ",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32015R1186",
+   "term": "preferred fuel",
+   "text_start": "‘preferred fuel’ means the single fuel which is to be preferably used for the local space heater according to the supplier's instructions;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32016R0631",
+   "term": "offshore power park module",
+   "text_start": "‘offshore power park module’ means a power park module located offshore with an offshore connection point;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32021R2116",
+   "term": "result indicator",
+   "text_start": "‘result indicator’ means a result indicator as referred to in Article 7(1), point (b), of Regulation (EU) 2021/2115;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32025R2091",
+   "term": "matrix",
+   "text_start": "‘matrix’ means an approach where a subset of the total number of possible samples for all factor combinations is tested at a specified time point and another su",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R0985",
+   "term": "engine production date",
+   "text_start": "‘engine production date’ means the date, expressed as the month and year, on which the engine passes the final check, after it has left the production line, and",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014L0059",
+   "term": "own funds requirements",
+   "text_start": "‘own funds requirements’ means the requirements laid down in Articles 92 to 98 of Regulation (EU) No 575/2013;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32025L2360",
+   "term": "soil regeneration",
+   "text_start": "‘soil regeneration’ means an intentional activity aimed at changing the condition of soil from degraded to healthy;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014H0478",
+   "term": "online gambling service",
+   "text_start": "‘online gambling service’ means any service which involves wagering a stake with monetary value in games of chance, including those with an element of skill, su",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R0643",
+   "term": "national authorities",
+   "text_start": "‘national authorities’ means national statistical institutes and other bodies responsible in each Member State for producing European statistics;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32010L0043",
+   "term": "senior management",
+   "text_start": "‘senior management’ means the person or persons who effectively conduct the business of a management company in accordance with Article 7(1)(b) of Directive 200",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014L0047",
+   "term": "commercial vehicle",
+   "text_start": "‘commercial vehicle’ means a motor vehicle and its trailer or semi-trailer used primarily for the transport of goods or passengers for commercial purposes, such",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R1805",
+   "term": "executing State",
+   "text_start": "‘executing State’ means the Member State to which a freezing order or confiscation order is transmitted for the purpose of recognition and execution;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32025R0418",
+   "term": "Material business unit",
+   "text_start": "‘Material business unit’ means a business unit as defined in Article 142(1), point (3), of Regulation (EU) No 575/2013 that is assessed by the issuer of asset-r",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "31962L0302",
+   "term": "skilled employment",
+   "text_start": "\"skilled employment\" means employment in the field of nuclear energy which requires specifically nuclear knowledge the acquisition of which calls for special tr",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32016R1903",
+   "term": "recreational fisheries",
+   "text_start": "‘recreational fisheries’ means non-commercial fishing activities exploiting marine biological resources such as for recreation, tourism or sport.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32012R0236",
+   "term": "credit default swap",
+   "text_start": "‘credit default swap’ means a derivative contract in which one party pays a fee to another party in return for a payment or other benefit in the case of a credi",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32018R1725",
+   "term": "data concerning health",
+   "text_start": "‘data concerning health’ means personal data related to the physical or mental health of a natural person, including the provision of healthcare services, which",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32014R0523",
+   "term": "covered bond",
+   "text_start": "‘covered bond’ means a bond as referred to in Article 52(4) of Directive 2009/65/EC;",
+   "by_reference": true,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42010X1120(01)",
+   "term": "Windscreen",
+   "text_start": "‘Windscreen’ means the frontal glazing of the vehicle situated between the A-pillars.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42019X1724",
+   "term": "Attachment fittings",
+   "text_start": "‘Attachment fittings’ means bolts or other components used to attach the seat to the vehicle;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42026X2499",
+   "term": "Approval of a vehicle type",
+   "text_start": "\"Approval of a vehicle type\" means the full procedure whereby a Contracting Party to the Agreement certifies that a vehicle type meets the technical requirement",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42008X0314(01)",
+   "term": "80 per cent stop valve",
+   "text_start": "‘80 per cent stop valve’ means a device that limits the filling at maximum 80 per cent of the capacity of the container;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42007X1123(01)",
+   "term": "Seat bight",
+   "text_start": "‘Seat bight’ means the area close to the intersection of the surfaces of the vehicle seat cushion and the seat back.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32002R2321",
+   "term": "access rights",
+   "text_start": "\"access rights\" means licences and rights to use knowledge or pre-existing know-how;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42018X0178",
+   "term": "Rechargeable Electrical Energy Storage System (REESS)",
+   "text_start": "‘Rechargeable Electrical Energy Storage System (REESS)’ means the rechargeable energy storage system which provides electrical energy for propulsion.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42010X0710(06)",
+   "term": "Critical field of vision",
+   "text_start": "‘Critical field of vision’ means the area in which a critical object has to be detected by means of a device for indirect vision and that is defined by an angle",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32003D0745",
+   "term": "swift and adequate compensation",
+   "text_start": "\"swift and adequate compensation\": payment, within 90 days of the slaughter of the animals, of compensation corresponding to the market value of the animals imm",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X2039",
+   "term": "Evaporative emissions",
+   "text_start": "\"Evaporative emissions\" means in the context of this Regulation the hydrocarbon vapours lost from the fuel system of a motor vehicle during parking and immediat",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42014X0314(02)",
+   "term": "First axis (symbol 1)",
+   "text_start": "\"First axis (symbol 1)\" means an axis through the reference centre and perpendicular to the observation half-plane;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42013X0327(01)",
+   "term": "Open type traction battery",
+   "text_start": "‘Open type traction battery’ means a type of battery requiring liquid and generating hydrogen gas released to the atmosphere.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X0386",
+   "term": "Passenger compartment",
+   "text_start": "‘Passenger compartment’ means the space for occupant accommodation, bounded by the roof, floor, side walls, doors, outside glazing, front bulkhead and rear bulk",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42018X0237",
+   "term": "Axle-lift device",
+   "text_start": "‘Axle-lift device’ means a device permanently fitted to a vehicle for the purpose of reducing or increasing the load on the axle(s), according to the loading co",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32004L0038",
+   "term": "Host Member State",
+   "text_start": "\"Host Member State\" means the Member State to which a Union citizen moves in order to exercise his/her right of free movement and residence.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42008X0730(01)",
+   "term": "Cord",
+   "text_start": "‘Cord’ means the strands forming the fabric of the plies in the pneumatic tyre ( 2 ) ;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X1718",
+   "term": "Substitute function",
+   "text_start": "\"Substitute function\" means any specified front-lighting and/or front light-signalling, be it a front-lighting and/or a front light-signalling function, or a mo",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X2276",
+   "term": "Unset",
+   "text_start": "' Unset ' means the state of a VAS in which an alarm condition cannot be transmitted to warning devices.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42010X0930(02)",
+   "term": "Overall width",
+   "text_start": "‘Overall width’ means the distance between the two vertical planes defined in paragraph 2.11 above.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42026X1534",
+   "term": "Enhanced Child Restraint System",
+   "text_start": "\"Enhanced Child Restraint System\" (ECRS) means a device capable of accommodating a child occupant in a sitting or supine position. It is so designed as to dimin",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42011X0507(01)",
+   "term": "Non-return valve",
+   "text_start": "‘Non-return valve’ means an automatic valve which allows gas to flow in only one direction.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X0829",
+   "term": "Offside",
+   "text_start": "‘Offside’ means the left side of the vehicle for right-hand traffic",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42016X1723",
+   "term": "Cornering lamp",
+   "text_start": "‘Cornering lamp’ means a lamp used to provide supplementary illumination of that part of the road which is located near the forward corner of the vehicle at the",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32002R2321",
+   "term": "enterprise grouping",
+   "text_start": "\"enterprise grouping\" means any legal entity made up for the most part of SMEs and representing their interests;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42019X2142",
+   "term": "ISOFIX",
+   "text_start": "‘ISOFIX’ is a system for the connection of child restraint systems to vehicles which has two vehicle rigid anchorages, two corresponding rigid attachments on th",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X1366",
+   "term": "Temporary-use spare unit",
+   "text_start": "‘Temporary-use spare unit’ means an assembly of any wheel and tyre that does not fall within the definition of standard spare unit and which falls within one of",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42020X1597",
+   "term": "Vehicle Type with Regard to its Advanced Emergency Braking System",
+   "text_start": "‘Vehicle Type with Regard to its Advanced Emergency Braking System’ means a category of vehicles which do not differ in such essential aspects as: (a) Vehicle f",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42026X0308",
+   "term": "Material manufacturer / material supplier",
+   "text_start": "\"Material manufacturer / material supplier\" means the person or body who provides to the retreader the retreading or repair materials.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32003L0086",
+   "term": "residence permit",
+   "text_start": "\"residence permit\" means any authorisation issued by the authorities of a Member State allowing a third country national to stay legally in its territory, in ac",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42007X1206(01)",
+   "term": "Reference data",
+   "text_start": "‘Reference data’ means one or several of the following characteristics of a seating position: 2.1.1. the ‘H’ point and the ‘R’ point and their relationship, 2.1",
+   "by_reference": false,
+   "correct": false,
+   "defect": "text cut, runs into the next item ('2.2. ‘Three-dimensional')"
+  },
+  {
+   "celex": "42015X0703(01)",
+   "term": "In-service test",
+   "text_start": "‘In-service test’ means the test and evaluation of conformity conducted in accordance with paragraph 9.2.1 of this Regulation.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42014X0930(02)",
+   "term": "Rated voltage",
+   "text_start": "‘Rated voltage’ : input voltage marked on the ballast or on the light source in the case that the ballast is integrated with the light source.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42010X0630(01)",
+   "term": "Vehicle type",
+   "text_start": "‘Vehicle type’ means motor vehicles which do not differ in such essential respects as the ‘external surface’;",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42011X1123(03)",
+   "term": "Principal grooves",
+   "text_start": "‘Principal grooves’ means the wide circumferential grooves positioned in the central zone of the tyre tread, which, in the case of passenger and light truck (co",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X1463",
+   "term": "Central Tyre Inflation System (CTIS)",
+   "text_start": "‘Central Tyre Inflation System (CTIS)’ means a system fitted on a vehicle which controls the air pressure in each tyre fitted to an axle of the vehicle with air",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "32001L0096",
+   "term": "terminal operator",
+   "text_start": "\"terminal operator\" shall mean the owner of a terminal, or any organisation or person to whom the owner has transferred the responsibility for loading or unload",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42025X1453",
+   "term": "Braking test",
+   "text_start": "\"Braking test\" means a series of a specified number of test runs of the same test tyre repeated within a short time frame.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42021X1861",
+   "term": "Open type traction battery",
+   "text_start": "‘Open type traction battery’ means a type of battery requiring filling with liquid and generating hydrogen gas that is released to the atmosphere.",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "42010X0717(03)",
+   "term": "Front underrun protection (FUP)",
+   "text_start": "‘Front underrun protection (FUP)’ means the presence at the front of the vehicle of either: 3.1.6.1. A special device (FUPD); or 3.1.6.2. Body work, chassis par",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  },
+  {
+   "celex": "31998L0071",
+   "term": "design",
+   "text_start": "‘design’ means the appearance of the whole or a part of a product resulting from the features of, in particular, the lines, contours, colours, shape, texture an",
+   "by_reference": false,
+   "correct": true,
+   "defect": ""
+  }
+ ]
+}
