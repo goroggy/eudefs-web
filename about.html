@@ -20,14 +20,16 @@ uses the same viewer. It is not an official publication: the act on EUR-Lex is t
 
 <h2>What is in it</h2>
 <table>
-<tr><th>Definitions</th><td>34,710 from 2,448 acts in force (plus 207 acts whose definition provision could not be split into items)</td></tr>
-<tr><th>Different terms</th><td>17,799 term names as spelled (17,647 when hyphen, leading article and acronym variants are merged)</td></tr>
-<tr><th>“Uses” links between terms</th><td>26,104 — a definition uses, in its text, a term the same act defines</td></tr>
-<tr><th>Terms defined together in one act</th><td>2,379 acts with 2–193 terms each (the “co-defined” option and the ⁂ act map)</td></tr>
-<tr><th>Broader / narrower links (the tree)</th><td>5,239 — headok 2,520, genus 1,735, genus+head 816, head 168</td></tr>
-<tr><th>Statements true in one act only</th><td>7,894 (shown in the hierarchy band with the act's name, not in the tree)</td></tr>
-<tr><th>Definitions pointing to another act's definition</th><td>1,717 resolved (of 3,420 pointer definitions)</td></tr>
-<tr><th>Hungarian names</th><td>18,344 items paired with the Hungarian version of the same article; 13,994 of them link to HJusDefs</td></tr>
+<tr><th>Definitions</th><td>34,715 from 2,448 acts in force (plus 207 acts whose definition provision could not be split into items)</td></tr>
+<tr><th>Different terms</th><td>17,802 term names as spelled (17,649 when hyphen, leading article and acronym variants are merged)</td></tr>
+<tr><th>Concepts</th><td>20,732 — a name that means different things in different acts is several concepts
+(1,504 names; “competent authority” is 70), each shown as “name · subject”</td></tr>
+<tr><th>“Uses” links between terms</th><td>26,836 — a definition uses, in its text, a term the same act defines</td></tr>
+<tr><th>Terms defined together in one act</th><td>2,380 acts with 2–193 terms each (the “co-defined” option and the ⁂ act map)</td></tr>
+<tr><th>Broader / narrower links (the tree)</th><td>3,258 — headok 1,297, genus 1,192, genus+head 711, head 58</td></tr>
+<tr><th>Statements true in one act only</th><td>1,305 (shown in the hierarchy band with the act's name, not in the tree)</td></tr>
+<tr><th>Definitions pointing to another act's definition</th><td>1,736 resolved (of 3,445 pointer definitions)</td></tr>
+<tr><th>Hungarian names</th><td>18,352 items paired with the Hungarian version of the same article; 14,002 of them link to HJusDefs</td></tr>
 </table>
 
 <h2>How it was made</h2>
@@ -41,6 +43,28 @@ Each text is the act <i>as adopted</i>, not a consolidated version; a link to th
 <li><b>Definition provisions</b> are the articles (or numbered sections of UN Regulations and recommendations)
 titled “Definitions”, or holding definition-shaped items (<code>‘term’ means …</code>). Articles that amend another
 act are excluded; definitions inside annexes are not covered.</li>
+<li><b>Concepts.</b> A definition holds “for the purposes of” its own act, so one name can mean unrelated things:
+“applicant” is an asylum seeker in one act, a visa applicant in another and a person applying for a landfill permit in a
+third. A graph of names would join those fields through the shared word, so here a node is a <i>concept</i>: the
+definitions of one name that say the same thing. Definitions are joined when they have the same wording
+(5,747 joins), when one only points to the other (1,727) or both point to the same act (302), when
+their words are very similar (4,089; rare words count more, and a group is compared with a group as a whole), or
+when a language model, shown the two definitions, judged them one notion (2,092). The model was asked about every
+pair the words do not settle — each group of definitions against its three nearest same-named groups, and each
+definition that only points to an act not held here against the groups of its name: 6,936 questions
+(<a href="concept_verdicts.jsonl">concept_verdicts.jsonl</a>), answered “same” 2,851, “different” 4,050,
+“cannot tell” 35; 131 “same” answers were not followed because the joined group would have held
+one act twice or a pair judged different. The answers are stored, not asked again: a language model does not
+give the same answer twice. Where no verdict exists the words decide (26 joins of the same field with shared
+words, 0 pointers placed with the one same-named concept of their field). Two definitions of one name
+in the same act are never joined, and neither are two short definitions that each name something the other does not
+(“Agency” is the European Chemicals Agency in one act and the European Maritime Safety Agency in the next).
+A name with several concepts gets a subject label per concept. For a concept up to four acts define, the label is what
+the title of the earliest of them says that act is about (“Visa Information System (VIS) and…”, “+1” for one more act;
+4,290 concepts); for a concept of more acts, the EUR-Lex directory heading those acts share (297). The label
+describes the <i>act</i>, not the definition, and is cut at 110 characters. Every link below is made inside one act and therefore runs between the concepts of that act.
+The joining is cautious on purpose: a wrong join draws a link from one field into another, a missed join only leaves two
+same-named concepts side by side.</li>
 <li><b>Uses.</b> A term the same act defines, found in a definition's text after the defined name itself; the longer
 name wins (“ISOFIX child restraint system” over “restraint”). Same act only: there the word means what the act defines it to mean.</li>
 <li><b>The tree</b> follows the strict rule of HJusDefs. <i>genus</i>: the definition says what kind of thing the
@@ -51,14 +75,14 @@ they nest; <i>head</i>: the same, not confirmed by the check (shown as a candida
 not to nest is not in the tree. The tree has no cycles: where two links contradict each other, the name-carried one stays
 and the other becomes a local statement.</li>
 <li><b>Meanings.</b> The same name often means different things in different acts, so the concept tree also works
-at the level of one definition: 34,710 source-bound meanings (one per definition, plus 9,788 “source contexts” — a
+at the level of one definition: 34,715 source-bound meanings (one per definition, plus 9,773 “source contexts” — a
 category a definition names but that is not defined in the same act). A meaning's <i>kind-of</i> link
 (2,795) goes only to a definition of the <i>same</i> act: that act says what kind of thing it is and
 defines that kind itself. Where the kind is not defined in the act, the statement stays on the definition
-(12,859 such facts) and is not continued upward — another act's definition of the same name is never
+(12,843 such facts) and is not continued upward — another act's definition of the same name is never
 borrowed. Quality, read by an independent reviewer on random samples: 25 of 30 kind-of links right (the misses: the first
 member of a list taken as the kind, the object of a gerund, “type of X”), 20 of 25 source contexts naming the right kind.
-The tree page counts name-level links (“from the name”, 3,504) and meaning-level links (2,795) together, so its
+The tree page counts name-level links (“from the name”, 2,066) and meaning-level links (2,795) together, so its
 figure is higher than the name-level count above. A link such as <code>tree.html?fogalom=motor vehicle&amp;jelentes=…</code> selects one meaning.</li>
 <li><b>Other relations than kind-of.</b> A definition can say how a term relates to another term of the <i>same</i> act
 without saying it is a kind of it, following the three “broader” relations of thesaurus standards (ISO 25964, ISO 704):
@@ -84,6 +108,10 @@ mark). The sample was read before the final small fixes, which were checked by c
 <li><b>Against the Hungarian extraction</b> of the same acts: on 1,883 acts present in both, the Hungarian side has
 2,071 definition articles and the English extraction finds 1,975; of the rest, 52 are amending articles
 correctly left out here. On 1,975 articles found by both, the item count is equal or off by one in 1,717.</li>
+<li><b>Concepts:</b> the joining rests on word overlap, which does not see that “absconding” in two migration acts is
+one notion said in different words, nor that two similarly worded definitions cover different things.
+11,228 kind-of statements and 1,992 name-carried links are left off the tree because the broader name
+is not defined in the same act and no single concept of it is of the same field. An independent reader judged random samples of 25 per question (2026-12-07, the fifth such reading; the four before it led to rule changes and to the model verdicts). Joined concepts: 21 one notion, 3 with a real difference in what is covered, 1 wrong (“produced” of a 1980 trade agreement and of the deforestation regulation, joined on a model verdict). Names split into several concepts: 15 pairs really different, 9 borderline (the same kind of thing with another scope: the Mediterranean Sea delimited two ways), 1 the same thing twice (a term one act defines in two of its parts; the model has since been asked about those too). Subject labels: 46 of 50 told the sense apart; they name the act, not the sense. Tree links between concepts: 23 right, 2 borderline (the broader concept taken from an unrelated act), none wrong. The reader&#x27;s own verdict was still “not fit to publish”: the samples are small, the rates are rough, and a fifth of the split names remain a judgement call.</li>
 <li><b>Links</b> (independent readings of random samples, not stored): uses 36 of 40 right before the longer-name fix;
 pointers 25 of 25; Hungarian pairs 40 of 40, none shifted. Genus tree links: an independent reader found 23 of 30 right before the last fixes (genus taken from a complement instead of the head, quantity words such as “set of”, a minority act deciding a name); after those fixes a fresh sample of 30 read by the developer:
 26 right. After the last fixes (quantity words, enumeration members, minority acts) a fresh sample of 30 name-level genus links read by the developer:
